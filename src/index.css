@@ -1,0 +1,85 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-destructive: var(--destructive);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-accent: var(--accent);
+}
+
+@layer base {
+  :root {
+    --background: #fff;
+    --foreground: #0a0a0a;
+    --primary: #1677ff;
+    --primary-foreground: #fff;
+    --primary-hover: #4096ff;
+    --text: #0a0a0a;
+    --muted: #f5f5f5;
+    --muted-foreground: #737373;
+    --destructive: #e7000b;
+    --secondary: #f5f5f5;
+    --secondary-foreground: #171717;
+    --sidebar: #fafafa;
+    --sidebar-foreground: #0a0a0a;
+    --sidebar-primary: #1677ff;
+    --sidebar-primary-foreground: #fff;
+    --sidebar-accent: #f5f5f5;
+    --sidebar-accent-foreground: #171717;
+    --sidebar-border: #e5e5e5;
+    --table-header-bg: #f5f6fa;
+    --accent: #f9f3f4;
+  }
+
+  [data-theme='dark'] {
+    --background: #0a0a0a;
+    --foreground: #fafafa;
+    --primary: #1677ff;
+    --primary-foreground: #fff;
+    --primary-hover: #4096ff;
+    --text: #fafafa;
+    --muted: #262626;
+    --muted-foreground: #a1a1a1;
+    --destructive: #ff6467;
+    --secondary: #262626;
+    --secondary-foreground: #a1a1a1;
+    --sidebar: #171717;
+    --sidebar-foreground: #fafafa;
+    --sidebar-primary: #1677ff;
+    --sidebar-primary-foreground: #fff;
+    --sidebar-accent: #262626;
+    --sidebar-accent-foreground: #fafafa;
+    --sidebar-border: #ffffff1a;
+    --table-header-bg: #1d1d1d;
+    --accent: #1d293d;
+  }
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-sans);
+  transition: all 0.4s;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #eaeaea transparent;
+}

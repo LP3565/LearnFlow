@@ -1,0 +1,10 @@
+{
+  "name": "姓名",
+  "email": "邮箱",
+  "namePlaceholder": "请输入姓名搜索",
+  "emailPlaceholder": "请输入邮箱搜索",
+  "deletePopconfirmTitle": "删除该用户",
+  "deletePopconfirmDescription": "确定删除该用户吗？",
+  "editRoleSuccess": "修改角色成功",
+  "role": "角色"
+}

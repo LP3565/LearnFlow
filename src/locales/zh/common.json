@@ -1,0 +1,19 @@
+{
+  "creationTime": "创建时间",
+  "updateTime": "更新时间",
+  "edit": "编辑",
+  "delete": "删除",
+  "confirm": "确定",
+  "cancel": "取消",
+  "submit": "提交",
+  "deletionSuccessful": "删除成功",
+  "activationSuccessful": "启用成功",
+  "disablingSuccessful": "禁用成功",
+  "addedSuccessfully": "添加成功",
+  "editingSuccessful": "编辑成功",
+  "operate": "操作",
+  "yes": "是",
+  "no": "否",
+  "showTotal": "第 {{page}} 页，共 {{total}} 条",
+  "serialNumber": "序号"
+}

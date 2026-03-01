@@ -1,0 +1,29 @@
+.page-transition-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* 进入动画 */
+.fade-enter {
+  opacity: 0;
+  transform: translateX(20%);
+}
+
+.fade-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 400ms ease-out, transform 400ms ease-out;
+}
+
+/* 退出动画 */
+.fade-exit {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-exit-active {
+  opacity: 0;
+  transform: translateX(-20%);
+  transition: opacity 400ms ease-in, transform 400ms ease-in;
+}

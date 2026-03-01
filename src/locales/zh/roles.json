@@ -1,0 +1,16 @@
+{
+  "addRole": "添加角色",
+  "editRole": "编辑角色",
+  "roleNameSearchPlaceholder": "请输入角色名称搜索",
+  "roleName": "角色名称",
+  "roleDescription": "角色描述",
+  "roleNamePlaceholder": "请输入角色名称",
+  "roleNameRequiredErrorMessage": "请填写角色名称",
+  "roleDescriptionRequiredErrorMessage": "请填写角色描述",
+  "menuPermissionsRequiredErrorMessage": "请填写菜单权限",
+  "roleDescriptionPlaceholder": "请输入角色描述",
+  "menuPermissions": "菜单权限",
+  "menuPermissionsPlaceholder": "请选择菜单权限",
+  "deletePopconfirmTitle": "删除该角色",
+  "deletePopconfirmDescription": "确定删除该角色吗？"
+}

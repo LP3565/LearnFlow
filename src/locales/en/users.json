@@ -1,0 +1,10 @@
+{
+  "name": "Name",
+  "email": "Email",
+  "namePlaceholder": "Please enter your name to search",
+  "emailPlaceholder": "Please enter email to search",
+  "deletePopconfirmTitle": "Delete the user",
+  "deletePopconfirmDescription": "Are you sure to delete the user?",
+  "editRoleSuccess": "Successfully modified the role",
+  "role": "Role"
+}

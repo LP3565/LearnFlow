@@ -1,0 +1,19 @@
+{
+  "creationTime": "Creation time",
+  "updateTime": "Update time",
+  "edit": "Edit",
+  "delete": "Delete",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "submit": "Submit",
+  "deletionSuccessful": "Deletion successful",
+  "activationSuccessful": "Activation successful",
+  "disablingSuccessful": "Disabling successful",
+  "addedSuccessfully": "Added successfully",
+  "editingSuccessful": "Editing successful",
+  "operate": "operate",
+  "yes": "Yes",
+  "no": "No",
+  "showTotal": "Page {{page}}, a total of {{total}}",
+  "serialNumber": "Serial Number"
+}

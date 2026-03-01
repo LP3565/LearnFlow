@@ -1,0 +1,17 @@
+{
+  "data": [
+    {
+      "_id": "692d4c9a2d71a0521aa744c1",
+      "name": "系统应用",
+      "isVisible": true,
+      "showInMenuBar": true,
+      "isEnabled": true,
+      "parent": null,
+      "sortOrder": 0,
+      "type": 0,
+      "createdAt": "2025-12-01 16:06:50",
+      "updatedAt": "2025-12-01 16:06:50",
+      "__v": 0
+    }
+  ]
+}

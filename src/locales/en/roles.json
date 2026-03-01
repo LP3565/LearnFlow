@@ -1,0 +1,16 @@
+{
+  "addRole": "Add Role",
+  "editRole": "Edit Role",
+  "roleNameSearchPlaceholder": "Please enter the role name to search.",
+  "roleName": "Role Name",
+  "roleDescription": "Role Description",
+  "roleNamePlaceholder": "Please enter the role name.",
+  "roleNameRequiredErrorMessage": "Please enter the role name.",
+  "roleDescriptionRequiredErrorMessage": "Please fill in the role description.",
+  "menuPermissionsRequiredErrorMessage": "Please fill in the menu permissions.",
+  "roleDescriptionPlaceholder": "Please enter a role description.",
+  "menuPermissions": "Menu permissions",
+  "menuPermissionsPlaceholder": "Please select menu permissions",
+  "deletePopconfirmTitle": "Delete this role",
+  "deletePopconfirmDescription": "Are you sure you want to delete this role?"
+}
